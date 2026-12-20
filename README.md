@@ -58,7 +58,7 @@ run 2: success
 The generated data is deliberately dirty: ~3% of trips arrive a day late, ~1% are duplicated within a file,
 some of yesterday's rows are re-sent, ~2% are invalid, and one file has an extra column.
 
-## Design decisions (interview notes)
+## Design decisions 
 
 **Idempotency comes from rebuilding, not from deltas.** For every affected pickup date the pipeline deletes
 that date's silver, quarantine and gold rows and rebuilds them from *all* bronze rows for that date, inside
