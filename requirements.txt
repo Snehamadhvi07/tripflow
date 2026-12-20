@@ -1,0 +1,2 @@
+# The pipeline itself uses only the Python standard library (sqlite3, csv).
+pytest>=8
